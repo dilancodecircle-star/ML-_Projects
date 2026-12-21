@@ -7,7 +7,7 @@ class Car {
 
     }
     draw(ctx) {
-        ctx.beginpath();
+        ctx.beginPath();
         ctx.rect(
             this.x - this.width / 2,
             this.y - this.height / 2,
