@@ -9,7 +9,7 @@ class Controls {
 
     }
     #addKeyboardListeners() {
-        documnet.onkeydown = (event) => {
+        document.onkeydown = (event) => {
             switch (event.key) {
                 case "ArrowLeft":
                     this.left = true;
@@ -30,7 +30,7 @@ class Controls {
             }
             console.table(this);
         }
-        documnet.onkeyup = (event) => {
+        document.onkeyup = (event) => {
             switch (event.key) {
                 case "ArrowLeft":
                     this.left = false;
