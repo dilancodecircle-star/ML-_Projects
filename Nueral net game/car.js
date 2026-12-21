@@ -27,6 +27,9 @@ class Car {
         if (this.speed < -this.maxspeed / 2) {
             this.speed = -this, maxspeed / 2;
         }
+        if (this.speed < 0) {
+            this.speed += this.friction;
+        }
         this.y -= this.speed;
     }
     draw(ctx) {
